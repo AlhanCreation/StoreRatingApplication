@@ -2,7 +2,7 @@
 
 ## 🎥 Demo Video
 
-[Watch the demo video](https://drive.google.com/drive/folders/15hB7fsJmFKp_0ug0KhodggPjDargkuvw?usp=sharing)
+[Watch the demo video Store Rating Application](https://drive.google.com/drive/folders/15hB7fsJmFKp_0ug0KhodggPjDargkuvw?usp=sharing)
 
 A comprehensive web application for managing and rating stores, built with a modern tech stack. The application supports multiple user roles including administrators, store owners, and regular users, providing a complete solution for store management.
 
