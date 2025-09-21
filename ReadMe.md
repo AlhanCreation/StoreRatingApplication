@@ -1,5 +1,9 @@
 # Store Rating Application
 
+## 🎥 Demo Video
+
+[Watch the demo video](https://drive.google.com/drive/folders/15hB7fsJmFKp_0ug0KhodggPjDargkuvw?usp=sharing)
+
 A comprehensive web application for managing and rating stores, built with a modern tech stack. The application supports multiple user roles including administrators, store owners, and regular users, providing a complete solution for store management.
 
 ## 🌟 Features
@@ -92,8 +96,8 @@ store-rating-app/
 
 ## 📖 Documentation
 
-- **[Backend API Documentation](backend/ReadMe.md)** - Detailed API endpoints, authentication, and backend setup
-- **[Frontend Documentation](frontend/README.md)** - Frontend setup, components, and development guide
+- **[Backend API Documentation] - Detailed API endpoints, authentication, and backend setup
+- **[Frontend Documentation] - Frontend setup, components, and development guide
 
 ## 🔧 Available Scripts
 
